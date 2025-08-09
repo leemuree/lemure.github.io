@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>le mure — مراجعات وعروض</title>
+  <style>
+    :root{
+      --accent:#d4af37; /* ذهبي فاخر */
+      --bg:#faf9f6; /* خلفية فاتحة */
+      --card:#ffffff;
+      --muted:#7a7a7a;
+      --radius:14px;
+      font-family: "Segoe UI", Tahoma, "Noto Sans Arabic", sans-serif;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      background:var(--bg);
+      color:#2b2b2b;
+      line-height:1.5;
+    }
+    .container{max-width:1100px;margin:28px auto;padding:18px;}
+    header{display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{
+      width:56px;height:56px;border-radius:50%;
+      border:2px solid var(--accent);
+      display:flex;align-items:center;justify-content:center;
+      color:var(--accent);font-weight:700;font-size:20px;
+      background:white;
+    }
+    nav a{margin-left:12px;text-decoration:none;color:var(--muted);font-weight:600}
+    nav a:hover{color:var(--accent)}
+    .hero{
+      margin-top:22px;
+      padding:28px;border-radius:var(--radius);
+      display:grid;grid-template-columns:1fr 360px;gap:20px;align-items:center;
+      background-color:var(--card);
+      box-shadow:0 6px 30px rgba(0,0,0,0.04);
+    }
+    .hero h1{margin:0;font-size:28px;color:var(--accent)}
+    .hero p{color:var(--muted);margin-top:8px}
+    .search{margin-top:14px;display:flex;gap:8px;}
+    .search input{flex:1;padding:10px;border-radius:10px;border:1px solid #ddd}
+    .search button{padding:10px 14px;border-radius:10px;border:none;background:var(--accent);color:white;font-weight:600}
+    .card{background:var(--card);padding:16px;border-radius:12px;box-shadow:0 4px 20px rgba(0,0,0,0.03)}
+    .product{display:flex;gap:12px;align-items:center;padding:12px;border-radius:10px;border:1px solid #eee;margin-bottom:12px}
+    .p-thumb{width:84px;height:84px;border-radius:10px;background:#f5f5f5;display:flex;align-items:center;justify-content:center;font-weight:700}
+    .p-info{flex:1}
+    .p-info h3{margin:0;font-size:16px;color:var(--accent)}
+    .p-info p{margin:6px 0;color:var(--muted);font-size:14px}
+    .btn{padding:8px 12px;border-radius:10px;border:none;background:var(--accent);color:white;font-weight:700;cursor:pointer;text-decoration:none}
+    .btn:hover{opacity:0.9}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:18px}
+    footer{margin-top:28px;color:var(--muted);text-align:center;padding:24px 8px;font-size:14px}
+    @media(max-width:880px){
+      .hero{grid-template-columns:1fr;}
+      .grid{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">L</div>
+        <div>
+          <div style="font-weight:800">le mure</div>
+          <div style="color:var(--muted);font-size:13px">مراجعات وعروض حصرية</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#home">الرئيسية</a>
+        <a href="#products">العروض</a>
+        <a href="#blog">مقالات</a>
+        <a href="#contact">اتصل</a>
+      </nav>
+    </header>
+
+    <section class="hero" id="home">
+      <div>
+        <h1>أفضل العروض والمنتجات مع le mure</h1>
+        <p>نقدم لك مراجعات حصرية وعروض مميزة للتسويق بالعمولة، اختياراتنا تناسب ذوقك وتضمن لك الربح.</p>
+        <div class="search">
+          <input placeholder="ابحث عن منتج أو عرض..." />
+          <button>🔍 بحث</button>
+        </div>
+        <div class="grid">
+          <div class="card">
+            <h4>مقال مميز</h4>
+            <p>كيف تختار المنتج الأفضل للتسويق في 2025 — خطوات عملية.</p>
+          </div>
+          <div class="card">
+            <h4>دليل المبتدئين</h4>
+            <p>ابدأ بدون ميزانية: أفضل منصات مجانية للتسويق بالعمولة.</p>
+          </div>
+        </div>
+      </div>
+
+      <aside class="card">
+        <h3>عروض حصرية</h3>
+        <div class="product">
+          <div class="p-thumb">صورة</div>
+          <div class="p-info">
+            <h3>اسم المنتج</h3>
+            <p>وصف قصير عن المنتج ولماذا هو مناسب للتسويق.</p>
+            <a class="btn" href="#" target="_blank">احصل على العرض</a>
+          </div>
+        </div>
+        <div class="product">
+          <div class="p-thumb">صورة</div>
+          <div class="p-info">
+            <h3>منتج آخر</h3>
+            <p>نقطة بيع سريعة مع عرض مغري.</p>
+            <a class="btn" href="#" target="_blank">رابط العمولة</a>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="products" style="margin-top:22px">
+      <h2 style="color:var(--accent)">أحدث العروض</h2>
+      <div style="display:flex;flex-direction:column;gap:12px;margin-top:12px">
+        <div class="card">
+          <div style="display:flex;align-items:center;gap:14px">
+            <div style="width:96px;height:96px;border-radius:12px;background:#f5f5f5;display:flex;align-items:center;justify-content:center">صورة</div>
+            <div style="flex:1">
+              <h3 style="margin:0;color:var(--accent)">عرض 1</h3>
+              <p style="margin:6px 0;color:var(--muted)">الوصف المختصر + نقاط القوة.</p>
+              <a class="btn" href="#" target="_blank">اشترِ الآن</a>
+            </div>
+          </div>
+        </div>
+        <div class="card">
+          <div style="display:flex;align-items:center;gap:14px">
+            <div style="width:96px;height:96px;border-radius:12px;background:#f5f5f5;display:flex;align-items:center;justify-content:center">صورة</div>
+            <div style="flex:1">
+              <h3 style="margin:0;color:var(--accent)">عرض 2</h3>
+              <p style="margin:6px 0;color:var(--muted)">لمحة عن العرض ولماذا يستحق النشر.</p>
+              <a class="btn" href="#" target="_blank">رابط العمولة</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="blog" style="margin-top:22px">
+      <h2 style="color:var(--accent)">مقالات ومراجعات</h2>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px">
+        <div class="card"><h4>عنوان مقال 1</h4><p style="color:var(--muted)">ملخص سريع للمقال.</p></div>
+        <div class="card"><h4>عنوان مقال 2</h4><p style="color:var(--muted)">ملخص سريع للمقال.</p></div>
+        <div class="card"><h4>عنوان مقال 3</h4><p style="color:var(--muted)">ملخص سريع للمقال.</p></div>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:22px">
+      <h2 style="color:var(--accent)">اتصل بنا</h2>
+      <div class="card" style="display:flex;gap:14px;align-items:center;flex-direction:column;padding:18px">
+        <p style="color:var(--muted);margin:0">للتعاون أو روابط الأفلييت أرسل رسالة على:</p>
+        <div style="display:flex;gap:8px;margin-top:8px">
+          <a class="btn" href="mailto:you@example.com">البريد الإلكتروني</a>
+          <a class="btn" href="#" target="_blank">انستجرام</a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="year"></span> le mure — جميع الحقوق محفوظة
+    </footer>
+  </div>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
